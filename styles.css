@@ -1,7 +1,46 @@
+:root {
+    --font-family: Rubik, sans-serif;
+    --background-color: hsl(226, 43%, 10%);
+    --color-card-report: hsl(246, 80%, 60%);
+    --color-cards: hsl(235, 46%, 20%);
+    --color-cards-hover: #33397A;
+    --color-back-card-work: hsl(15, 100%, 70%);
+    --color-back-card-play: hsl(195, 74%, 62%);
+    --color-back-card-study: hsl(348, 100%, 68%);
+    --color-back-card-exercise: hsl(145, 58%, 55%);
+    --color-back-card-social: hsl(264, 64%, 52%);
+    --color-back-card-self: hsl(43, 84%, 65%);
+    --color-text-primary: hsl(0, 0%, 100%);
+    --color-text-secondary: hsl(236, 100%, 87%);
+    --color-text-no-selec: hsl(235, 45%, 61%);
+
+    --font-size-profile-name: 1.5rem;
+    --font-size-report-label: 0.9375rem;
+    --font-size-timeframe-control: 1.125rem;
+    --font-size-activity-title: 1.125rem;
+    --font-size-current-hours: 2rem;
+    --font-size-previous-period: 0.9375rem;
+
+    --font-weight-profile-name: 300;
+    --font-weight-report-label: 400;
+    --font-weight-timeframe-control: 400;
+    --font-weight-activity-title: 500;
+    --font-weight-current-hours: 300;
+    --font-weight-previous-period: 400;
+
+    --line-height-profile-name: 1.2;
+    --line-height-report-label: 1.2;
+    --line-height-timeframe-control: 1.22;
+    --line-height-activity-title: 1.22;
+    --line-height-current-hours: 1.1875;
+    --line-height-previous-period: 1.2;
+
+}
+
 *, *::before,*::after {
     box-sizing: border-box;
 }
 
 body {
-    font-family: Rubik, sans-serif;
+    font-family: var(--font-family);
 }
