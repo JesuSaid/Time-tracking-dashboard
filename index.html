@@ -7,140 +7,140 @@
   <title>Time tracking dashboard</title>
 </head>
 <body>
-  <main>
-    <div>
-      <h1>Report for <span>Jeremy Robson</span></h1>
-      <ul>
-        <li>Daily</li>
-        <li>Weekly</li>
-        <li>Monthly</li>
+  <main class="main">
+    <div class="tracker">
+      <h1 class="tracker__title">Report for <span>Jeremy Robson</span></h1>
+      <ul class="tracker__period">
+        <li class="tracker__time">Daily</li>
+        <li class="tracker__time">Weekly</li>
+        <li class="tracker__time">Monthly</li>
       </ul>
     </div>
 
-    <ul>
+    <ul class="tracker__dashboard">
       <li class="tracker__card">
-        <div></div>
-        <div>
-          <header>
+        <div class="tracker-card__banner" aria-hidden="true"></div>
+        <div class="tracker-card__content">
+          <header class="tracker-card__header">
             <h2>Work</h2>
-            <button><img src="./assets/images/icon-ellipsis.svg" alt=""></button>
+            <button type="button" aria-label="Work options"><img src="./assets/images/icon-ellipsis.svg" alt=""></button>
           </header>
-          <div>
-            <p>5hrs</p> <!-- daily -->
-            <p>Previous - 7hrs</p> <!-- daily -->
+          <div class="tracker-card__stats" data-timeframe="daily">
+            <p class="tracker-card__current">5hrs</p> <!-- daily -->
+            <p class="tracker-card__previous">Previous - 7hrs</p> <!-- daily -->
           </div>
-          <div>
-            <p>32hrs</p> <!-- weekly -->
-            <p> Previous - 36hrs</p> <!-- weekly -->
+          <div class="tracker-card__stats" data-timeframe="weekly" hidden>
+            <p class="tracker-card__current">32hrs</p> <!-- weekly -->
+            <p class="tracker-card__previous"> Previous - 36hrs</p> <!-- weekly -->
           </div>
-          <div>
-            <p>103hrs</p> <!-- monthly -->
-            <p>Previous - 128hrs</p> <!-- monthly -->
+          <div class="tracker-card__stats" data-timeframe="monthly" hidden>
+            <p class="tracker-card__current">103hrs</p> <!-- monthly -->
+            <p class="tracker-card__previous">Previous - 128hrs</p> <!-- monthly -->
           </div>
         </div>
       </li>
-      <li>
-        <div></div>
-        <div>
+      <li class="tracker__card">
+        <div class="tracker-card__banner" aria-hidden="true"></div>
+        <div class="tracker-card__content">
           <header>
             <h2>Play</h2>
-            <button><img src="./assets/images/icon-ellipsis.svg" alt=""></button>
+            <button type="button" aria-label="Play options"><img src="./assets/images/icon-ellipsis.svg" alt=""></button>
           </header>
-          <div>
-            <p>1hr</p><!-- daily -->
-            <p>Previous - 2hrs</p> <!-- daily -->
+          <div class="tracker-card__stats" data-timeframe="daily">
+            <p class="tracker-card__current">1hr</p><!-- daily -->
+            <p class="tracker-card__previous">Previous - 2hrs</p> <!-- daily -->
           </div>
-          <div>
-            <p>10hrs</p> <!-- weekly -->
-            <p>Previous - 8hrs</p> <!-- weekly -->
+          <div class="tracker-card__stats" data-timeframe="weekly" hidden>
+            <p class="tracker-card__current">10hrs</p> <!-- weekly -->
+            <p class="tracker-card__previous">Previous - 8hrs</p> <!-- weekly -->
           </div>
-          <div>
-            <p>23hrs</p> <!-- monthly -->
-            <p>Previous - 29hrs</p> <!-- monthly -->
+          <div class="tracker-card__stats" data-timeframe="monthly" hidden>
+            <p class="tracker-card__current">23hrs</p> <!-- monthly -->
+            <p class="tracker-card__previous">Previous - 29hrs</p> <!-- monthly -->
           </div>
         </div>
       </li>
-      <li>
-        <div></div>
-        <div>
+      <li class="tracker__card">
+        <div class="tracker-card__banner" aria-hidden="true"></div>
+        <div class="tracker-card__content">
           <header>
             <h2>Study</h2>
-            <button><img src="./assets/images/icon-ellipsis.svg" alt=""></button>
+            <button type="button" aria-label="Study options"><img src="./assets/images/icon-ellipsis.svg" alt=""></button>
           </header>
-          <div>
-            <p>0hrs</p> <!-- daily -->
-            <p>Previous - 1hr</p> <!-- daily -->
+          <div class="tracker-card__stats" data-timeframe="daily">
+            <p class="tracker-card__current">0hrs</p> <!-- daily -->
+            <p class="tracker-card__previous">Previous - 1hr</p> <!-- daily -->
           </div>
-          <div>
-            <p>4hrs</p> <!-- weekly -->
-            <p>Previous - 7hrs</p> <!-- weekly -->
+          <div class="tracker-card__stats" data-timeframe="weekly" hidden>
+            <p class="tracker-card__current">4hrs</p> <!-- weekly -->
+            <p class="tracker-card__previous">Previous - 7hrs</p> <!-- weekly -->
           </div>
-          <div>
-            <p>13hrs</p> <!-- monthly -->
-            <p>Previous - 19hrs</p> <!-- monthly -->
+          <div class="tracker-card__stats" data-timeframe="monthly" hidden>
+            <p class="tracker-card__current">13hrs</p> <!-- monthly -->
+            <p class="tracker-card__previous">Previous - 19hrs</p> <!-- monthly -->
           </div>
         </div>
       </li>
-      <li>
-        <div></div>
-        <div>
+      <li class="tracker__card">
+        <div class="tracker-card__banner" aria-hidden="true"></div>
+        <div class="tracker-card__content">
           <header>
             <h2>Exercise</h2>
-            <button><img src="./assets/images/icon-ellipsis.svg" alt=""></button>
+            <button type="button" aria-label="Exercise options"><img src="./assets/images/icon-ellipsis.svg" alt=""></button>
           </header>
-          <div>
-            <p>1hr</p> <!-- daily -->
-            <p>Previous - 1hr</p> <!-- daily -->
+          <div class="tracker-card__stats" data-timeframe="daily">
+            <p class="tracker-card__current">1hr</p> <!-- daily -->
+            <p class="tracker-card__previous">Previous - 1hr</p> <!-- daily -->
           </div>
-          <div>
-            <p>4hrs</p> <!-- weekly -->
-            <p>Previous - 5hrs</p> <!-- weekly -->
+          <div class="tracker-card__stats" data-timeframe="weekly" hidden>
+            <p class="tracker-card__current">4hrs</p> <!-- weekly -->
+            <p class="tracker-card__previous">Previous - 5hrs</p> <!-- weekly -->
           </div>
-          <div>
-            <p>11hrs</p> <!-- monthly -->
-            <p>Previous - 18hrs</p> <!-- monthly -->
+          <div class="tracker-card__stats" data-timeframe="monthly" hidden>
+            <p class="tracker-card__current">11hrs</p> <!-- monthly -->
+            <p class="tracker-card__previous">Previous - 18hrs</p> <!-- monthly -->
           </div>
         </div>
       </li>
-      <li>
-        <div></div>
-        <div>
+      <li class="tracker__card">
+        <div class="tracker-card__banner" aria-hidden="true"></div>
+        <div class="tracker-card__content">
           <header>
             <h2>Social</h2>
-            <button><img src="./assets/images/icon-ellipsis.svg" alt=""></button>
+            <button type="button" aria-label="Social options"><img src="./assets/images/icon-ellipsis.svg" alt=""></button>
           </header>
-          <div>
-            <p>1hr</p> <!-- daily -->
-            <p>Previous - 3hrs</p> <!-- daily -->
+          <div class="tracker-card__stats" data-timeframe="daily">
+            <p class="tracker-card__current">1hr</p> <!-- daily -->
+            <p class="tracker-card__previous">Previous - 3hrs</p> <!-- daily -->
           </div>
-          <div>
-            <p>5hrs</p> <!-- weekly -->
-            <p>Previous - 10hrs</p> <!-- weekly -->
+          <div class="tracker-card__stats" data-timeframe="weekly" hidden>
+            <p class="tracker-card__current">5hrs</p> <!-- weekly -->
+            <p class="tracker-card__previous">Previous - 10hrs</p> <!-- weekly -->
           </div>
-          <div>
-            <p>21hrs</p> <!-- monthly -->
-            <p>Previous - 23hrs</p> <!-- monthly -->
+          <div class="tracker-card__stats" data-timeframe="monthly" hidden>
+            <p class="tracker-card__current">21hrs</p> <!-- monthly -->
+            <p class="tracker-card__previous">Previous - 23hrs</p> <!-- monthly -->
           </div>
         </div>
       </li>
-      <li>
-        <div></div>
-        <div>
+      <li class="tracker__card">
+        <div class="tracker-card__banner" aria-hidden="true"></div>
+        <div class="tracker-card__content">
           <header>
             <h2>Self Care</h2>
-            <button><img src="./assets/images/icon-ellipsis.svg" alt=""></button>
+            <button type="button" aria-label="Self Care options"><img src="./assets/images/icon-ellipsis.svg" alt=""></button>
           </header>
-          <div>
-            <p>0hrs</p> <!-- daily -->
-            <p>Previous - 1hr</p> <!-- daily -->
+          <div class="tracker-card__stats" data-timeframe="daily">
+            <p class="tracker-card__current">0hrs</p> <!-- daily -->
+            <p class="tracker-card__previous">Previous - 1hr</p> <!-- daily -->
           </div>
-          <div>
-            <p>2hrs</p> <!-- weekly -->
-            <p>Previous - 2hrs</p> <!-- weekly -->
+          <div class="tracker-card__stats" data-timeframe="weekly" hidden>
+            <p class="tracker-card__current">2hrs</p> <!-- weekly -->
+            <p class="tracker-card__previous">Previous - 2hrs</p> <!-- weekly -->
           </div>
-          <div>
-            <p>7hrs</p> <!-- monthly -->
-            <p>Previous - 11hrs</p> <!-- monthly -->
+          <div class="tracker-card__stats" data-timeframe="monthly" hidden>
+            <p class="tracker-card__current">7hrs</p> <!-- monthly -->
+            <p class="tracker-card__previous">Previous - 11hrs</p> <!-- monthly -->
           </div>
         </div>
       </li>
