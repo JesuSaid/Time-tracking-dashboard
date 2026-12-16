@@ -35,6 +35,10 @@
     --line-height-current-hours: 1.1875;
     --line-height-previous-period: 1.2;
 
+    --space-md: 1rem;
+    --space-lg: 1.5rem;
+    --space-xl: 2rem;
+    --radius-card: 1rem;
 }
 
 *, *::before,*::after {
@@ -49,7 +53,7 @@ body {
     display: flex;
     align-items: center;
     justify-content: center;
-    padding: 1rem;
+    padding: var(--space-md);
 }
 
 img {
@@ -68,9 +72,9 @@ img {
     background-color: var(--color-card-report);
     display: flex;
     flex-direction: row;
-    border-radius: 1rem;
-    padding: 2rem 1.5rem;
-    gap: 1rem;
+    border-radius: var(--radius-card);
+    padding: var(--space-xl) var(--space-lg);
+    gap: var(--space-md);
     min-height: 133px;
     min-width: 327px;
 }
@@ -103,13 +107,13 @@ img {
     top: -8.5rem;
     margin: 0;
     padding: 0;
-    border-radius: 1rem;
+    border-radius: var(--radius-card);
     background-color: var(--color-cards);
     list-style: none;
     display: flex;
     justify-content: space-between;
     align-items: flex-end;
-    padding: 2rem 2.5rem;
+    padding: var(--space-xl) 2.5rem;
     min-height: 203px;
     min-width: 327px;
 }
