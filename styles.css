@@ -70,9 +70,12 @@ img {
     gap: var(--space-lg);
 }
 
+.tracker {
+    background-color: var(--color-cards);
+    border-radius: var(--radius-card);
+}
+
 .tracker__report {
-    position: relative;
-    z-index: 10;
     background-color: var(--color-card-report);
     display: flex;
     flex-direction: row;
@@ -93,6 +96,7 @@ img {
     margin: 0;
     font-size: var(--font-size-report-label);
     font-weight: var(--font-weight-report-label);
+    color: var(--color-text-secondary);
     display: flex;
     flex-direction: column;
     justify-content: center;
@@ -103,21 +107,16 @@ img {
     font-size: var(--font-size-profile-name);
     font-weight: var(--font-weight-profile-name);
     line-height: var(--line-height-profile-name);
+    color: var(--color-text-primary);
 }
 
 .tracker__period {
-    position: relative;
-    z-index: 0;
     margin: 0;
-    padding: 0;
-    border-radius: var(--radius-card);
-    background-color: var(--color-cards);
+    padding: var(--space-lg);
     list-style: none;
     display: flex;
     justify-content: space-between;
-    align-items: flex-end;
-    padding: var(--space-xl) 2.5rem;
-    min-height: 203px;
+    align-items: center;
 }
 
 .tracker__time > button {
@@ -125,6 +124,14 @@ img {
     font-size: var(--font-size-timeframe-control);
     font-weight: var(--font-weight-timeframe-control);
     line-height: var(--line-height-timeframe-control);
+    background-color: transparent;
+    border: none;
+    color: var(--color-text-no-selec);
+    padding: 0;
+}
+
+.tracker__time > button[aria-pressed='true'] {
+    color: var(--color-text-primary);
 }
 
 .tracker__dashboard {
