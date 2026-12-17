@@ -35,10 +35,13 @@
     --line-height-current-hours: 1.1875;
     --line-height-previous-period: 1.2;
 
+    --space-sm: 0.5rem;
     --space-md: 1rem;
     --space-lg: 1.5rem;
     --space-xl: 2rem;
     --radius-card: 1rem;
+
+    --card-banner-height: 2.375rem;
 }
 
 *, *::before,*::after {
@@ -143,11 +146,85 @@ img {
     gap: var(--space-lg);
 }
 
+.tracker-card {
+    position: relative;
+    padding-block-start: var(--card-banner-height);
+}
+
+.tracker-card--work > .tracker-card__banner {
+    background-color: var(--color-back-card-work);
+    background-image: url('./assets/images/icon-work.svg');
+}
+
+.tracker-card--play > .tracker-card__banner {
+    background-color: var(--color-back-card-play);
+    background-image: url('./assets/images/icon-play.svg');
+}
+
+.tracker-card--study > .tracker-card__banner {
+    background-color: var(--color-back-card-study);
+    background-image: url('./assets/images/icon-study.svg');
+}
+
+.tracker-card--exercise > .tracker-card__banner {
+    background-color: var(--color-back-card-exercise);
+    background-image: url('./assets/images/icon-exercise.svg');
+}
+
+.tracker-card--social > .tracker-card__banner {
+    background-color: var(--color-back-card-social);
+    background-image: url('./assets/images/icon-social.svg');
+}
+
+.tracker-card--selfCare > .tracker-card__banner {
+    background-color: var(--color-back-card-self);
+    background-image: url('./assets/images/icon-self-care.svg');
+}
+
+.tracker-card__banner {
+    position: absolute;
+    inset: 0;
+    border-radius: var(--radius-card);
+    background-repeat: no-repeat;
+    background-position: right 1rem top -0.625rem;
+}
+
+.tracker-card__content {
+    position: relative;
+    background-color: var(--color-cards);
+    border-radius: var(--radius-card);
+    padding: var(--space-lg);
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+    gap: var(--space-sm);
+}
+
+.tracker-card__header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: var(--space-md);
+}
+
 .tracker-card__header > h2 {
     margin: 0;
     font-size: var(--font-size-activity-title);
     font-weight: var(--font-weight-activity-title);
     line-height: var(--line-height-activity-title);
+}
+
+.tracker-card__header > button {
+    background-color: transparent;
+    border: none;
+    padding: 0;
+}
+
+.tracker-card__stats:not([hidden]) {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: var(--space-sm) var(--space-md);
 }
 
 .tracker-card__current {
@@ -162,4 +239,5 @@ img {
     font-size: var(--font-size-previous-period);
     font-weight: var(--font-weight-previous-period);
     line-height: var(--line-height-previous-period);
+    color: var(--color-text-secondary);
 }
