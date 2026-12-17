@@ -131,6 +131,11 @@ img {
     border: none;
     color: var(--color-text-no-selec);
     padding: 0;
+    cursor: pointer;
+}
+
+.tracker__time > button:hover {
+    color: var(--color-text-primary);
 }
 
 .tracker__time > button[aria-pressed='true'] {
@@ -199,6 +204,10 @@ img {
     gap: var(--space-sm);
 }
 
+.tracker-card__content:hover {
+    background-color: var(--color-cards-hover);
+}
+
 .tracker-card__header {
     display: flex;
     justify-content: space-between;
@@ -217,6 +226,16 @@ img {
     background-color: transparent;
     border: none;
     padding: 0;
+    cursor: pointer;
+}
+
+.tracker-card__header > button:hover img {
+    filter: brightness(0) invert(1);
+}
+
+.tracker__time > button:focus-visible, .tracker-card__header > button:focus-visible {
+    outline: solid 2px var(--color-text-primary);
+    outline-offset: 0.25rem ;
 }
 
 .tracker-card__stats:not([hidden]) {
