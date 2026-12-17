@@ -90,7 +90,7 @@ img {
 }
 
 .tracker__avatar {
-    max-inline-size: 64px;
+    max-inline-size: 4rem;
     border-radius: 50%;
     border: 3px solid var(--color-text-primary);
 }
@@ -259,4 +259,36 @@ img {
     font-weight: var(--font-weight-previous-period);
     line-height: var(--line-height-previous-period);
     color: var(--color-text-secondary);
+}
+
+@media screen and (min-width: 40rem) {
+    :root {
+        --font-size-profile-name: 2rem;
+        --font-size-current-hours: 3rem;
+        --line-height-profile-name: 1.1875;
+        --line-height-current-hours: 1.208;
+        --card-banner-height: 2.625rem;
+    }
+
+    body {
+        padding-inline: 2.5rem;
+    }
+
+    .tracker__avatar {
+        max-inline-size: 4.5rem;
+    }
+
+    .tracker__dashboard {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .tracker-card__stats:not([hidden]) {
+        flex-direction: column;
+        align-items: start;
+    }
+
+    .tracker-card__content {
+        padding: 1.75rem;
+        gap: 1.3125rem;
+    }
 }
