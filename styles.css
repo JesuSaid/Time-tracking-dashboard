@@ -86,7 +86,7 @@ img {
     border-radius: var(--radius-card);
     padding: var(--space-xl) var(--space-lg);
     gap: var(--space-md);
-    min-height: 133px;
+    min-height: 8.3125rem;
 }
 
 .tracker__avatar {
@@ -290,5 +290,61 @@ img {
     .tracker-card__content {
         padding: 1.75rem;
         gap: 1.3125rem;
+    }
+}
+
+@media screen and (min-width: 68.75rem) {
+    :root {
+        --font-size-profile-name: 2.5rem;
+        --font-size-current-hours: 3.5rem;
+        --line-height-profile-name: 1.2;
+        --line-height-current-hours: 1.1964;
+        --card-banner-height: 2.8125rem;
+    }
+
+    body {
+        min-height: 100vh;
+    }
+
+    .main {
+        grid-template-columns: repeat(4, minmax(0, 1fr));
+        max-width: 69.375rem;
+        gap: 1.875rem;
+    }
+
+    .tracker {
+        grid-area: 1/1/1/2;
+        display: flex;
+        flex-direction: column;
+    }
+
+    .tracker__report {
+        flex-direction: column;
+        align-items: start;
+        gap: 2.5rem;
+        padding: 1.875rem;
+        flex-grow: 1;
+    }
+
+    .tracker__period {
+        align-items: start;
+        flex-direction: column;
+        gap: 1.25rem;
+        padding: 1.875rem;
+    }
+
+    .tracker__avatar {
+        max-inline-size: 4.875rem;
+    }
+
+    .tracker__dashboard {
+        grid-area: 1/2/1/5;
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+        gap: 1.875rem;
+    }
+
+    .tracker-card__content {
+        padding: 1.875rem;
+        gap: 1.5rem;
     }
 }
