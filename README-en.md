@@ -2,7 +2,7 @@
 
 A solution to the Frontend Mentor Time tracking dashboard challenge. This responsive dashboard presents time spent on six activities and lets users view daily, weekly and monthly statistics.
 
-[Versi?n en espa?ol](./README.md) ? [Live site](https://jesusaid.github.io/Time-tracking-dashboard/) ? [Repository](https://github.com/JesuSaid/Time-tracking-dashboard)
+[Versión en español](./README.md) · [Live site](https://jesusaid.github.io/Time-tracking-dashboard/) · [Repository](https://github.com/JesuSaid/Time-tracking-dashboard)
 
 ## Features
 
@@ -19,17 +19,17 @@ The three-dot buttons have accessible names and are prepared for a future extens
 
 Screenshots of the local implementation, captured in Chrome. The selected periods demonstrate all three views. Reloading the page restores Daily.
 
-### Desktop ? Daily ? 1440 ? 1024
+### Desktop · Daily · 1440 × 1024
 
 ![Desktop dashboard with the profile on the left and six activities showing Daily statistics](./assets/images/dashboard-desktop-daily.png)
 
-### Mobile ? Weekly ? 375 px wide
+### Mobile · Weekly · 375 px wide
 
 A full-page screenshot showing all six activities in one column.
 
 ![Full mobile dashboard with Weekly selected](./assets/images/dashboard-mobile-weekly.png)
 
-### Tablet ? Monthly ? 768 px wide
+### Tablet · Monthly · 768 px wide
 
 ![Tablet dashboard with Monthly selected and activities in two columns](./assets/images/dashboard-tablet-monthly.png)
 
@@ -100,7 +100,7 @@ Controls declare `type="button"`, retain native keyboard behavior and display an
 
 The avatar has empty alternative text because the adjacent text identifies the person. Decorative banners are excluded with `aria-hidden`. Options buttons have activity-specific accessible names.
 
-Contrast review led to changing ?Report for? to white. Inactive period contrast remains a known limitation documented below.
+Contrast review led to changing “Report for” to white. Inactive period contrast remains a known limitation documented below.
 
 ### Development milestones
 
@@ -118,7 +118,7 @@ The local implementation was reviewed in Chrome using temporary verification too
 | Tab, Shift+Tab, Enter and Space | Correct traversal and activation with visible focus |
 | Widths of 320, 375, 768 and 1440 px | No horizontal overflow in the tests |
 | Breakpoint boundaries at 639/640 and 1099/1100 px | Correct layout transitions |
-| 1440 ? 400 px window and actual 200%/400% browser zoom | Beginning and end remain reachable by scrolling |
+| 1440 × 400 px window and actual 200%/400% browser zoom | Beginning and end remain reachable by scrolling |
 | HTML-Validate recommended rules | 0 errors and 0 warnings |
 | CSS and JavaScript syntax | No errors detected |
 | Rendered fonts and local resources | Rubik 300/400/500 and resources loaded correctly |
@@ -126,14 +126,14 @@ The local implementation was reviewed in Chrome using temporary verification too
 
 **Known limitations**
 
-- Inactive period controls retain an approximate contrast ratio of 3.79:1 against their background. The axe-core review flags this against a 4.5:1 target for that text. The ?Report for? correction is already applied.
+- Inactive period controls retain an approximate contrast ratio of 3.79:1 against their background. The axe-core review flags this against a 4.5:1 target for that text. The “Report for” correction is already applied.
 - Automated checks and keyboard testing do not replace screen reader testing. A real screen reader test has not been performed.
 - Small visual differences remain compared with the JPG references, including avatar size and mobile card height.
 - Tests and screenshots cover the local version. The public site should be checked again after publishing these changes.
 
 ## Future development
 
-The agreed extension is a per-activity options menu with a ?View details? action for inspecting current and previous hours across Daily, Weekly and Monthly using `data.json`.
+The agreed extension is a per-activity options menu with a “View details” action for inspecting current and previous hours across Daily, Weekly and Monthly using `data.json`.
 
 Before implementation, its presentation needs to be defined and opening, closing, keyboard navigation, accessible state and focus management checked. The original challenge does not specify this menu's actions.
 
