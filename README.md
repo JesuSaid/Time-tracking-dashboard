@@ -1,112 +1,148 @@
-# Frontend Mentor - Time tracking dashboard
+# Time tracking dashboard
 
-![Design preview for the Time tracking dashboard coding challenge](./preview.jpg)
+Soluci?n del reto Time tracking dashboard de Frontend Mentor. Un panel responsive presenta el tiempo dedicado a seis actividades y permite consultar sus estad?sticas diarias, semanales y mensuales.
 
-## Welcome! 👋
+[English version](./README-en.md) ? [Sitio publicado](https://jesusaid.github.io/Time-tracking-dashboard/) ? [Repositorio](https://github.com/JesuSaid/Time-tracking-dashboard)
 
-Thanks for checking out this front-end coding challenge.
+## Funcionalidades
 
-[Frontend Mentor](https://www.frontendmentor.io) challenges help you improve your coding skills by building realistic projects.
+- Perfil de Jeremy Robson y actividades Work, Play, Study, Exercise, Social y Self Care.
+- Selecci?n exclusiva entre Daily, Weekly y Monthly. Daily es el periodo inicial.
+- Horas actuales y anteriores para cada actividad, con las etiquetas Yesterday, Last Week y Last Month.
+- Presentaci?n de cero horas y distinci?n entre `1hr` y `hrs`.
+- Distribuci?n de una columna en m?vil, dos columnas de actividades en tablet y tres junto al perfil vertical en escritorio.
+- Estados de hover, selecci?n y foco visible.
 
-**To do this challenge, you need a basic understanding of HTML, CSS and JavaScript.**
+Los botones de tres puntos tienen nombre accesible y est?n preparados para una ampliaci?n posterior. Actualmente no abren un men? ni ejecutan acciones.
 
-## The challenge
+## Capturas reales
 
-Your challenge is to build out this dashboard and get it looking as close to the design as possible.
+Capturas de la implementaci?n local, tomadas en Chrome. Los periodos elegidos muestran las tres vistas disponibles. Al recargar, el panel vuelve a Daily.
 
-You can use any tools you like to help you complete the challenge. So if you've got something you'd like to practice, feel free to give it a go.
+### Escritorio ? Daily ? 1440 ? 1024
 
-If you would like to practice working with JSON data, we provide a local `data.json` file for the activities. This means you'll be able to pull the data from there instead of using the content in the `.html` file.
+![Panel de escritorio con el perfil a la izquierda y seis actividades en el periodo Daily](./assets/images/dashboard-desktop-daily.png)
 
-Your users should be able to:
+### M?vil ? Weekly ? ancho de 375 px
 
-- View the optimal layout for the site depending on their device's screen size
-- See hover states for all interactive elements on the page
-- Switch between viewing Daily, Weekly, and Monthly stats
+Captura de p?gina completa, con las seis actividades en una columna.
 
-### Want some support on the challenge? 
+![Panel m?vil completo con Weekly seleccionado](./assets/images/dashboard-mobile-weekly.png)
 
-[Join our community](https://www.frontendmentor.io/community) and ask questions in the **#help** channel.
+### Tablet ? Monthly ? ancho de 768 px
 
-### Expected behaviour
+![Panel tablet con Monthly seleccionado y actividades en dos columnas](./assets/images/dashboard-tablet-monthly.png)
 
-- The text for the previous period's time should change based on the active timeframe. For Daily, it should read "Yesterday" e.g "Yesterday - 2hrs". For Weekly, it should read "Last Week" e.g. "Last Week - 32hrs". For monthly, it should read "Last Month" e.g. "Last Month - 19hrs".
+## Tecnolog?as
 
-## Where to find everything
+- HTML sem?ntico, encabezados jer?rquicos, listas y botones nativos.
+- CSS con propiedades personalizadas, Grid, Flexbox, clases BEM y propiedades l?gicas.
+- Enfoque mobile-first con media queries `min-width`.
+- JavaScript nativo para eventos, atributos de datos y actualizaci?n del DOM.
+- Rubik alojada localmente, pesos 300, 400 y 500, con `font-display: swap`.
+- Git para organizar avances relacionados y GitHub Pages como alojamiento.
 
-Your task is to build out the project to the designs inside the `/design` folder. You will find both a mobile and a desktop version of the design.
+La aplicaci?n no necesita dependencias, frameworks ni compilaci?n.
 
-The designs are in JPG static format. Using JPGs will mean that you'll need to use your best judgment for styles such as `font-size`, `padding` and `margin`.
+## Ejecutar en local
 
-If you would like the Figma design file to gain experience using professional tools and build more accurate projects faster, you can [subscribe as a PRO member](https://www.frontendmentor.io/pro).
+Clona el repositorio y abre `index.html` en el navegador. Tambi?n puedes usar la extensi?n Live Server de tu editor para trabajar con recarga autom?tica.
 
-You will find all the required assets in the `/images` folder. The assets are already optimized.
+```sh
+git clone https://github.com/JesuSaid/Time-tracking-dashboard.git
+cd Time-tracking-dashboard
+```
 
-There is also a `style-guide.md` file containing the information you'll need, such as color palette and fonts.
+Los recursos usan rutas relativas. La aplicaci?n actual no solicita `data.json` mediante `fetch`, por lo que no necesita un servidor para cargar las estad?sticas.
 
-## Using AI coding assistants
+## Organizaci?n
 
-We've included two files to help you if you're using AI coding assistants (like Claude, GitHub Copilot, Cursor, etc.) while working on this challenge:
+| Ruta | Funci?n |
+| --- | --- |
+| `index.html` | Perfil, controles, seis tarjetas y estad?sticas de los tres periodos |
+| `styles.css` | Tokens, componentes, estados y distribuci?n responsive |
+| `fonts.css` | Declaraciones locales de Rubik |
+| `script.js` | Selecci?n de periodo, visibilidad y estado accesible |
+| `data.json` | Datos originales usados para contrastar las cifras del HTML |
+| `assets/images/` | Avatar, iconos, favicon y capturas reales |
+| `assets/Rubik/` | Archivos de la tipograf?a |
+| `design/` | Referencias visuales originales |
 
-- `AGENTS.md` - Contains detailed instructions for AI assistants on how to help you with this challenge. It's tailored to this challenge's difficulty level, so the AI will provide guidance appropriate to your learning stage—offering more support for beginner challenges and encouraging more independence on advanced ones.
-- `CLAUDE.md` - A pointer file that directs Claude-based tools to the AGENTS.md instructions.
+## Decisiones y aprendizajes
 
-**How to use them:** You don't need to do anything! These files are automatically detected by most AI coding tools. The AI will read them and adjust its behavior to be a better learning partner—guiding you toward solutions rather than just giving you the answers.
+### Estructura y datos
 
-**Note:** These files are designed to help you *learn*, not to do the work for you. The AI is instructed to ask questions, give hints, and explain concepts rather than writing complete solutions.
+Cada tarjeta contiene tres bloques de estad?sticas identificados mediante `data-timeframe`. Solo el bloque del periodo seleccionado permanece visible. Esta soluci?n permite practicar la relaci?n entre HTML y JavaScript y conservar la estructura de las tarjetas.
 
-## Building your project
+Las cifras y sus textos est?n escritos en HTML. `data.json` sirve como referencia de comprobaci?n y no se lee durante la ejecuci?n. Si se modifican los datos originales, tambi?n hay que actualizar el HTML.
 
-Feel free to use any workflow that you feel comfortable with. Below is a suggested process, but do not feel like you need to follow these steps:
+### Una funci?n compartida
 
-1. Initialize your project as a public repository on [GitHub](https://github.com/). Creating a repo will make it easier to share your code with the community if you need help. If you're not sure how to do this, [have a read-through of this Try Git resource](https://try.github.io/).
-2. Configure your repository to publish your code to a web address. This will also be useful if you need some help during a challenge as you can share the URL for your project with your repo URL. There are a number of ways to do this, and we provide some recommendations below.
-3. Look through the designs to start planning out how you'll tackle the project. This step is crucial to help you think ahead for CSS classes to create reusable styles.
-4. Before adding any styles, structure your content with HTML. Writing your HTML first can help focus your attention on creating well-structured content.
-5. Write out the base styles for your project, including general content styles, such as `font-family` and `font-size`.
-6. Start adding styles to the top of the page and work down. Only move on to the next section once you're happy you've completed the area you're working on.
+Los botones se seleccionan con `querySelectorAll` y cada evento obtiene el periodo desde `dataset.timeframe`. La funci?n `updateStatistics` recorre los bloques y modifica su propiedad `hidden`. Despu?s actualiza `aria-pressed` para que solo un bot?n represente la selecci?n activa.
 
-## Deploying your project
+La misma funci?n sirve para los tres periodos y las seis actividades. No se reconstruyen los controles, por lo que el foco se conserva durante el cambio.
 
-As mentioned above, there are many ways to host your project for free. Our recommended hosts are:
+### Decoraci?n y contenido
 
-- [GitHub Pages](https://pages.github.com/)
-- [Vercel](https://vercel.com/)
-- [Netlify](https://www.netlify.com/)
+Cada actividad combina una franja decorativa y una superficie de contenido. El contenedor usa `position: relative` y reserva espacio superior con `padding-block-start`. La franja usa posicionamiento absoluto con `inset: 0`, mientras que el contenido participa en el flujo y se pinta por encima.
 
-You can host your site using one of these solutions or any of our other trusted providers. [Read more about our recommended and trusted hosts](https://www.frontendmentor.io/guides/hosting-your-solution).
+Esto permiti? comprender por qu? el padding desplaza el contenido en el flujo, mientras que la decoraci?n absoluta ocupa el contenedor desde sus bordes. Los iconos de categor?a se presentan como fondos decorativos.
 
-## Create a custom `README.md`
+### Responsive y modelo de caja
 
-We strongly recommend overwriting this `README.md` with a custom one. We've provided a template inside the [`README-template.md`](./README-template.md) file in this starter code.
+La base m?vil se ampl?a desde `40rem` y `68.75rem`, equivalentes a 640 y 1100 px con un tama?o ra?z de 16 px. Las tarjetas usan `minmax(0, 1fr)` y permiten que los textos se acomoden sin forzar alturas r?gidas.
 
-The template provides a guide for what to add. A custom `README` will help you explain your project and reflect on your learnings. Please feel free to edit our template as much as you like.
+Se practicaron Grid para la distribuci?n, Flexbox para alinear contenido, unidades rem, interlineado sin unidad y tokens reutilizables para espacios, radios, colores y tipograf?a. Tambi?n se comprob? c?mo `box-sizing: border-box` incluye el borde en el tama?o del avatar.
 
-Once you've added your information to the template, delete this file and rename the `README-template.md` file to `README.md`. That will make it show up as your repository's README file.
+### Interacci?n y accesibilidad
 
-## Submitting your solution
+Los controles declaran `type="button"`, conservan el teclado nativo y muestran un contorno mediante `:focus-visible`. El periodo activo usa `aria-pressed` adem?s de una diferencia visual.
 
-Submit your solution on the platform for the rest of the community to see. Follow our ["Complete guide to submitting solutions"](https://www.frontendmentor.io/guides/how-to-submit-solutions) for tips on how to do this.
+El avatar tiene texto alternativo vac?o porque el nombre aparece al lado. Las franjas decorativas se excluyen mediante `aria-hidden`. Los botones de opciones tienen nombres espec?ficos para cada actividad.
 
-Remember, if you're looking for feedback on your solution, be sure to ask questions when submitting it. The more specific and detailed you are with your questions, the higher the chance you'll get valuable feedback from the community.
+La revisi?n de contraste llev? a cambiar ?Report for? a blanco. El contraste de los periodos inactivos permanece como limitaci?n conocida y se documenta debajo.
 
-## Sharing your solution
+### Trabajo por hitos
 
-There are multiple places you can share your solution:
+El desarrollo avanz? desde HTML y tipograf?a hasta presentaci?n m?vil, tablet, escritorio e interacci?n. Los commits en ingl?s agrupan cambios relacionados. Revisar diferencias, recursos y comportamiento antes de confirmar ayud? a detectar errores sin mezclar avances independientes.
 
-1. Share your solution page in the **#finished-projects** channel of the [community](https://www.frontendmentor.io/community). 
-2. Share on [X (formerly Twitter)](https://x.com/frontendmentor) and mention **@frontendmentor**, including the repo and live URLs in your post. We'd love to take a look at what you've built and help share it around.
-3. Share your solution on [LinkedIn](https://www.linkedin.com/company/frontend-mentor/).
-4. Blog about your experience building your project. Writing about your workflow, technical choices, and talking through your code is a brilliant way to reinforce what you've learned. Great platforms to write on are [dev.to](https://dev.to/), [Hashnode](https://hashnode.com/), and [CodeNewbie](https://community.codenewbie.org/).
+## Pruebas y l?mites
 
-We provide templates to help you share your solution once you've submitted it on the platform. Please do edit them and include specific questions when you're looking for feedback.
+Se revis? la implementaci?n local con Chrome y herramientas temporales de comprobaci?n. Estas herramientas no forman parte de las dependencias del proyecto.
 
-The more specific you are with your questions the more likely it is that another member of the community will give you feedback.
+| Comprobaci?n | Resultado |
+| --- | --- |
+| Seis actividades y tres periodos | Los 36 valores actuales y anteriores coinciden con `data.json` |
+| Cero, singular/plural y etiquetas anteriores | Correctos |
+| Selecciones repetidas y regreso a otros periodos | Datos y `aria-pressed` coherentes |
+| Tab, Shift+Tab, Enter y Espacio | Recorrido y activaci?n correctos, con foco visible |
+| Anchos 320, 375, 768 y 1440 px | Sin desbordamiento horizontal en las pruebas |
+| L?mites 639/640 y 1099/1100 px | Cambio correcto de distribuci?n |
+| Ventana de 1440 ? 400 px y zoom real 200 %/400 % | Inicio y final alcanzables mediante scroll |
+| HTML-Validate con reglas recomendadas | 0 errores y 0 advertencias |
+| Sintaxis CSS y JavaScript | Sin errores detectados |
+| Fuente renderizada y recursos locales | Rubik 300/400/500 y recursos cargados correctamente |
+| Consola y `git diff --check` durante la revisi?n | Sin errores ni problemas de espacios |
 
-## Got feedback for us?
+**Limitaciones conocidas**
 
-We love receiving feedback! We're always looking to improve our challenges and our platform. So if you have anything you'd like to mention, please email hi[at]frontendmentor[dot]io.
+- Los periodos inactivos conservan un contraste aproximado de 3.79:1 sobre su fondo. La revisi?n con axe-core lo se?ala frente al objetivo de 4.5:1 para ese texto. La correcci?n de ?Report for? ya est? aplicada.
+- Las pruebas autom?ticas y de teclado no sustituyen una prueba con lector de pantalla. Esa comprobaci?n no se ha realizado.
+- Existen peque?as diferencias visuales con los JPG, como el tama?o del avatar y la altura de las tarjetas m?viles.
+- Las pruebas y capturas corresponden a la versi?n local. El enlace p?blico debe comprobarse nuevamente despu?s de publicar estos cambios.
 
-This challenge is completely free. Please share it with anyone who will find it useful for practice.
+## Trabajo futuro
 
-**Have fun building!** 🚀
+La ampliaci?n acordada consiste en un men? por actividad con la opci?n ?Ver detalle?, que permita consultar las horas actuales y anteriores de Daily, Weekly y Monthly reutilizando `data.json`.
+
+Antes de implementarlo habr? que definir su presentaci?n y comprobar apertura, cierre, navegaci?n por teclado, estado accesible y gesti?n del foco. El reto original no especifica las acciones de ese men?.
+
+## Colaboraci?n con IA
+
+Desarroll? el HTML, CSS y JavaScript con acompa?amiento de ChatGPT/Codex como gu?a. La colaboraci?n incluy? planificaci?n por hitos, explicaci?n de conceptos, revisi?n de cambios, sugerencias de commits y comprobaciones funcionales, responsive y de accesibilidad.
+
+La IA tambi?n redact? estos README y tom? capturas reales de la implementaci?n. La documentaci?n describe las decisiones finalmente implementadas y distingue el trabajo futuro y las pruebas pendientes.
+
+## Autor y cr?ditos
+
+Desarrollado por [JesuSaid](https://github.com/JesuSaid). Dise?o y recursos del reto de [Frontend Mentor](https://www.frontendmentor.io). Las referencias del proyecto est?n en `design/` y la paleta original en [style-guide.md](./style-guide.md).
