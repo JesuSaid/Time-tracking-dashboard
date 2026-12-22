@@ -99,7 +99,7 @@ img {
     margin: 0;
     font-size: var(--font-size-report-label);
     font-weight: var(--font-weight-report-label);
-    color: var(--color-text-secondary);
+    color: var(--color-text-primary);
     display: flex;
     flex-direction: column;
     justify-content: center;
