@@ -7,6 +7,7 @@
   <link rel="stylesheet" href="fonts.css">
   <link rel="stylesheet" href="styles.css">
   <title>Time tracking dashboard</title>
+  <script src="./script.js" defer></script>
 </head>
 <body>
   <main class="main">
@@ -17,9 +18,9 @@
       </div>
 
       <ul class="tracker__period">
-        <li class="tracker__time"><button type="button" aria-pressed="true">Daily</button></li>
-        <li class="tracker__time"><button type="button" aria-pressed="false">Weekly</button></li>
-        <li class="tracker__time"><button type="button" aria-pressed="false">Monthly</button></li>
+        <li class="tracker__time"><button type="button" data-timeframe="daily" aria-pressed="true">Daily</button></li>
+        <li class="tracker__time"><button type="button" data-timeframe="weekly" aria-pressed="false">Weekly</button></li>
+        <li class="tracker__time"><button type="button" data-timeframe="monthly" aria-pressed="false">Monthly</button></li>
       </ul>
     </div>
 
